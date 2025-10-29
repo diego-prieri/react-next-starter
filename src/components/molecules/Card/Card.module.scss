@@ -1,0 +1,51 @@
+@import "../../../styles/variables";
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border-radius: $radius-lg;
+  border: 1px solid $color-border-primary;
+  background-color: $color-bg-primary;
+  overflow: hidden;
+  transition: all 0.2s;
+  cursor: default;
+
+  &:focus-within {
+    outline: 2px solid;
+    outline-color: $color-border-focus;
+    outline-offset: 2px;
+  }
+}
+
+.cardInteractive {
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $shadow-lg;
+    border-color: $color-primary-300;
+  }
+}
+
+.cardImageContainer {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardContent {
+  padding: $spacing-6;
+}
+
+.cardFooter {
+  padding: $spacing-4 $spacing-6;
+  border-top: 1px solid $color-border-primary;
+  margin-top: auto;
+}
+

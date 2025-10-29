@@ -1,0 +1,41 @@
+.heroSection {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.headingContainer {
+  margin-bottom: 1rem;
+}
+
+.textContainer {
+  margin-bottom: 2rem;
+}
+
+.buttonsContainer {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.featuresSection {
+  padding: 4rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.featuresHeading {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
