@@ -9,8 +9,8 @@ export const metadata: Metadata = {
     default: "Starter Project",
     template: "%s | Starter Project",
   },
-  description: "A production-ready Next.js starter with Atomic Design, CSS Modules (SCSS), and full accessibility support",
-  keywords: ["Next.js", "React", "TypeScript", "CSS Modules", "SCSS", "Accessibility"],
+  description: "A production-ready Next.js starter with Atomic Design, Tempo UI, and full accessibility support",
+  keywords: ["Next.js", "React", "TypeScript", "Tempo UI", "Atomic Design", "Accessibility"],
   authors: [{ name: "Starter Project" }],
   creator: "Starter Project",
   openGraph: {

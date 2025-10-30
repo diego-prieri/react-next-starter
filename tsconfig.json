@@ -30,10 +30,11 @@
       "@/utils/*": ["./src/utils/*"],
       "@/hooks/*": ["./src/hooks/*"],
       "@/types": ["./src/types/index"],
-      "@/types/*": ["./src/types/*"]
+      "@/types/*": ["./src/types/*"],
+      "@tempo-ui/*": ["./src/lib/tempo-ui/src/*"]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", "src/lib/tempo-ui/src/**/*.test.tsx", "src/lib/tempo-ui/src/**/*.test.ts", "src/lib/tempo-ui/vitest.config.ts", "src/lib/tempo-ui/tsconfig.json"]
 }
 

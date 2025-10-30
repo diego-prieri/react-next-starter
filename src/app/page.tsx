@@ -1,22 +1,33 @@
 import styles from "./page.module.scss";
-import { Button } from "@/atoms/Button/Button";
-import { Heading } from "@/atoms/Heading/Heading";
-import { Text } from "@/atoms/Text/Text";
-import { Card } from "@/molecules/Card/Card";
-import { Header } from "@/organisms/Header/Header";
-import { Footer } from "@/organisms/Footer/Footer";
+import { Button } from "@tempo-ui/atoms/Button";
+import { Text } from "@tempo-ui/atoms/Text";
+import { Card } from "@tempo-ui/molecules/Card";
+import { Header } from "@tempo-ui/organisms/Header";
 
 export default function HomePage() {
   return (
     <>
-      <Header />
+      <Header 
+        logo="Starter Project"
+        navigation={[
+          { label: "Home", href: "/" },
+          { label: "About", href: "/about" },
+          { label: "Contact", href: "/contact" }
+        ]}
+        actions={
+          <div className={styles.buttonsContainer}>
+            <Button variant="primary">Get Started</Button>
+            <Button variant="secondary">Documentation</Button>
+          </div>
+        }
+      />
       <main>
         <section className={styles.heroSection}>
-          <Heading as="h1" size="4xl" className={styles.headingContainer}>
+          <Text as="h1" variant="heading" size="4xl" className={styles.headingContainer}>
             Welcome to Starter Project
-          </Heading>
-          <Text size="xl" color="secondary" className={styles.textContainer}>
-            A production-ready starter with Next.js, Atomic Design and CSS Modules
+          </Text>
+          <Text variant="body" size="xl" className={styles.textContainer}>
+            A production-ready starter with Next.js, Atomic Design and Tempo UI
           </Text>
           <div className={styles.buttonsContainer}>
             <Button variant="primary">Get Started</Button>
@@ -25,26 +36,37 @@ export default function HomePage() {
         </section>
 
         <section className={styles.featuresSection}>
-          <Heading as="h2" size="3xl" className={styles.featuresHeading}>
+          <Text as="h2" variant="heading" size="3xl" className={styles.featuresHeading}>
             Features
-          </Heading>
+          </Text>
           <div className={styles.featuresGrid}>
             <Card
               title="Atomic Design"
-              description="Organized component structure following Atomic Design principles"
-            />
+              subtitle="Organized component structure following Atomic Design principles"
+            >
+              <Text variant="body" size="sm">
+                Learn more about our component architecture
+              </Text>
+            </Card>
             <Card
               title="WCAG 2.1 AA Accessibility"
-              description="All components meet the strictest accessibility standards"
-            />
+              subtitle="All components meet the strictest accessibility standards"
+            >
+              <Text variant="body" size="sm">
+                Built with accessibility in mind
+              </Text>
+            </Card>
             <Card
-              title="White-Label"
-              description="Easy customization of colors and typography through configuration"
-            />
+              title="Tempo UI Library"
+              subtitle="Modern component library with design tokens and theming"
+            >
+              <Text variant="body" size="sm">
+                Customizable design system
+              </Text>
+            </Card>
           </div>
         </section>
       </main>
-      <Footer />
     </>
   );
 }

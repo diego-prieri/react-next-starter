@@ -10,7 +10,13 @@ const nextConfig = {
       },
     ],
   },
+  webpack: (config) => {
+    config.resolve.alias = {
+      ...config.resolve.alias,
+      '@tempo-ui': require('path').resolve(__dirname, 'src/lib/tempo-ui/src'),
+    };
+    return config;
+  },
 };
 
 module.exports = nextConfig;
-
